@@ -6,7 +6,7 @@ Final-year B.Tech CSE (Data Science) student. Building AI/ML systems and full-st
 
 Data Science undergrad at Bennett University (CGPA 8.27 | SGPA(6th Sem.) 9.21, Class of 2027), focused on applied AI/ML/DS and Agentic AI. I build end to end: data pipelines, model training, and the frontend/backend to ship it as a working product, not just a notebook.
 
-Recently building an emotion-aware music platform (multimodal ML + agentic RAG), a CO₂ emissions forecasting system, and a legal-tech platform with blockchain-backed case storage. Also active in competitive programming (NeetCode 150 in Java) and have interned in both SDE and Data Science roles.
+Recently building an emotion-aware music platform (multimodal ML + agentic RAG), a CO₂ emissions forecasting system, and a legal-tech platform with blockchain-backed case storage. I also have interned in both SDE and Data Science roles.
 
 ## Key Projects
 
